@@ -2,7 +2,7 @@
 
 ## Group Name: WeCouldNotFigureOutAName
 
-## Group Members
+### Group Members
 - Pratham Garg (260782)
 - Kumar Vaibhav (260551)
 - Tanvi M (260579)
